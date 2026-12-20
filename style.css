@@ -1,0 +1,33 @@
+/* CSS eksternal Praktikum 4 */
+body {
+    font-family: 'Poppins', Arial, Helvetica, sans-serif;
+    margin: 0;
+    color: #222;
+    background-color: #f4f6f8;
+}
+.site-header {
+    background-color: #14532d;
+    color: #fff;
+    padding: 20px;
+    text-align: center;
+}
+.site-header h1 { margin-bottom: 4px; }
+.tagline { font-style: italic; margin-top: 4px; }
+.container {
+    display: flex;
+    gap: 16px;
+    padding: 20px;
+    flex-wrap: wrap;
+}
+.card {
+    background: #fff;
+    border: 1px solid #cfd8dc;
+    border-radius: 8px;
+    padding: 16px 20px;
+    flex: 1 1 260px;
+    box-shadow: 0 2px 6px rgba(0,0,0,.08);
+}
+.card.highlight { border-top: 4px solid #14532d; background-color: #f0fdf4; }
+.card h2 { margin-top: 0; color: #14532d; }
+a:hover { text-decoration: underline; }
+footer { text-align: center; padding: 12px; color: #666; }

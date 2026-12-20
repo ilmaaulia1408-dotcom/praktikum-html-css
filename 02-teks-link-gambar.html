@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Praktikum 2 - Teks, Link, dan Gambar</title>
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            color: #222;
+            line-height: 1.6;
+            max-width: 800px;
+            margin: 40px auto;
+            padding: 0 16px;
+        }
+        h1, h2 { color: #14532d; }
+        a { color: #14532d; font-weight: bold; }
+        a:hover { background-color: #e6f4ea; text-decoration: none; }
+        code { background: #eef2f7; padding: 2px 6px; border-radius: 4px; }
+        figure { margin: 24px 0; }
+        img { max-width: 100%; height: auto; border-radius: 8px; }
+        figcaption { color: #555; font-size: 14px; text-align: center; }
+        blockquote {
+            border-left: 4px solid #14532d;
+            background: #f4f6f8;
+            margin: 24px 0;
+            padding: 8px 16px;
+        }
+    </style>
+</head>
+<body>
+    <h1 id="topik">Praktikum 2: Teks, Link, dan Gambar</h1>
+    <p>
+        Kunjungi <a href="https://developer.mozilla.org" target="_blank" rel="noopener">MDN Web Docs</a>
+        untuk mempelajari HTML. Tautan tersebut terbuka pada tab baru.
+    </p>
+    <p>Kembali ke <a href="01-struktur-dasar.html">Praktikum 1</a> untuk melihat latihan sebelumnya.</p>
+
+    <nav aria-label="Navigasi isi halaman">
+        <a href="#gambar">Menuju Gambar</a> |
+        <a href="#kutipan">Menuju Kutipan</a>
+    </nav>
+
+    <h2 id="gambar">Gambar pada Halaman</h2>
+    <figure>
+        <img src="https://picsum.photos/seed/praktikumhtmlcss/800/450"
+             alt="Pemandangan alam sebagai ilustrasi materi praktikum HTML dan CSS"
+             width="800" height="450">
+        <figcaption>Gambar 2.1. Ilustrasi penggunaan elemen img, figure, dan figcaption.</figcaption>
+    </figure>
+
+    <h2 id="kutipan">Kutipan</h2>
+    <blockquote>
+        “HTML adalah bahasa markup standar untuk membuat halaman web.”
+        <cite>— MDN Web Docs</cite>
+    </blockquote>
+    <p><a href="#topik">Kembali ke bagian atas</a></p>
+</body>
+</html>

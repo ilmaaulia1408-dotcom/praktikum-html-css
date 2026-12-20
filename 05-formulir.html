@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Praktikum 5 - Formulir Pendaftaran</title>
+    <link rel="stylesheet" href="form.css">
+</head>
+<body>
+    <h1>Praktikum 5: Formulir Pendaftaran Praktikum</h1>
+
+    <form action="#" method="post">
+        <p>
+            <label for="nim">NIM:</label><br>
+            <input type="text" id="nim" name="nim" placeholder="Masukkan NIM" required>
+        </p>
+        <p>
+            <label for="nama">Nama Lengkap:</label><br>
+            <input type="text" id="nama" name="nama" placeholder="Masukkan nama lengkap" required>
+        </p>
+        <p>
+            <label for="email">Email:</label><br>
+            <input type="email" id="email" name="email" placeholder="nama@email.com" required>
+        </p>
+        <p>
+            <label for="nomor-hp">Nomor HP:</label><br>
+            <input type="tel" id="nomor-hp" name="nomor_hp" placeholder="08xxxxxxxxxx" required>
+        </p>
+        <p>
+            <label for="kelas">Kelas:</label><br>
+            <select id="kelas" name="kelas">
+                <option value="3A">3A</option>
+                <option value="3B" selected>3B</option>
+            </select>
+        </p>
+
+        <fieldset>
+            <legend>Jenis Kelamin</legend>
+            <label><input type="radio" name="jenis_kelamin" value="Laki-laki" required> Laki-laki</label>
+            <label><input type="radio" name="jenis_kelamin" value="Perempuan"> Perempuan</label>
+        </fieldset>
+
+        <fieldset>
+            <legend>Bahasa Pemrograman yang Dikuasai</legend>
+            <label><input type="checkbox" name="skill" value="HTML"> HTML</label>
+            <label><input type="checkbox" name="skill" value="CSS"> CSS</label>
+            <label><input type="checkbox" name="skill" value="JavaScript"> JavaScript</label>
+        </fieldset>
+
+        <p>
+            <button type="submit">Kirim Formulir</button>
+            <button type="reset">Atur Ulang</button>
+        </p>
+    </form>
+</body>
+</html>
